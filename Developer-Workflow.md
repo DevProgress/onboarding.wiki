@@ -1,4 +1,4 @@
-    // drafting...
+![](https://github.com/DevProgress/onboarding/blob/master/images/worfklow.png?raw=true)
   
 # Intro
 
