@@ -14,6 +14,7 @@ If you have a skillset you want to make use of, you can also find relevant issue
 * [Infrastructure](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+user%3Adevprogress+label%3Ainfra) (#peeps-infra on slack)
 * [Security](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+user%3Adevprogress+label%3Asecurity) (#peeps-security on slack)
 * [Accessibility](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+user%3Adevprogress+label%3Aa11y) (#peeps-a11y on slack)
+* [Ruby](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+user%3Adevprogress+label%3Aruby) (#peeps-ruby on slack)
 
 ## How to be a project lead
 
