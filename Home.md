@@ -4,7 +4,7 @@ Welcome to DevProgress! We're going to assume you've signed the contributor agre
 
 ## How to find things to work on
 
-If you're in the DevProgress Slack, hopefully you've introduced yourself and have been guided to a project that sounds interesting. If not, or if you're curious to see what we're working on, check out the [DevProgress Volunteer Board](https://devprogress.herokuapp.com). You can also browse the slack channels (projects start with #proj-).
+If you're in the DevProgress Slack, hopefully you've introduced yourself and have been guided to a project that sounds interesting. If not, or if you're curious to see what we're working on, please ask in #general. You can also browse the slack channels (projects start with #proj-).
 
 If you have a skillset you want to make use of, you can also find relevant issues in the DevProgress Github repos. The project leaders will be tagging issues, so you can filter by:
 
