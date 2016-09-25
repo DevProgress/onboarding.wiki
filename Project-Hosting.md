@@ -3,7 +3,7 @@
 ## Hosting:
 For static sites, use Github pages.
 
-If you absolutely need dynamic content, you can use the DevProgress Heroku account.
+If you absolutely need dynamic content, you can use the DevProgress Heroku account.  If you need an application added to the DevProgress Heroku account, please ask in #peeps-infra.
 
 If you wish to use another hosting provider like AWS, a volunteer is responsible for paying for the hosting.  This could count as an in-kind political donation - please refer to [Who pays for things?](https://github.com/DevProgress/onboarding/wiki/Who-Pays-for-Things%3F) for more information.
 
