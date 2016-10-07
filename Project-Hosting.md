@@ -21,3 +21,9 @@ If you wish to use AWS Cloudfront, you can do this, but a volunteer must pay for
 Should you application require a database, we suggest Postgresql, which can easily be hosted on Heroku.  If you wish to use a different database hosted somewhere else, a volunteer is responsible for paying for the hosting.  This could count as an in-kind political donation - please refer to [Who pays for things?](https://github.com/DevProgress/onboarding/wiki/Who-Pays-for-Things%3F) for more information.
 
 If you have questions, feel free to jump into the #peeps-infra slack channel and ask there.
+
+## Continuous Integration/Delivery
+
+A few project are using [Circle CI](https://circleci.com) for Continuous Integration and Continuous Delivery.
+
+For more info, [check out this guide to setting up CD with Circle CI and Github Pages](https://github.com/DevProgress/onboarding/wiki/Using-Circle-CI-with-Github-Pages-for-Continuous-Delivery)
